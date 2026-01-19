@@ -1,3 +1,4 @@
+import { useState } from "react"
 import { handleFormChange } from "../utils"
 import { useNavigate } from "react-router-dom"
 
@@ -6,7 +7,7 @@ const SignIn = () => {
     const navigate = useNavigate()
 
     const [error, setError] = useState(undefined)
-    const [data, setData] = useState({name: "", password: ""})
+    const [data, setData] = useState({ name: "", password: "" })
     const handleSubmit = async (e) => {
         e.preventDefault()
         setError(undefined)
@@ -72,7 +73,7 @@ const SignIn = () => {
                         required=""
                     />
                 </div>
-                <button type="submit" className="btn btn-primary" onClick={() => navigate("/")}>
+                <button type="submit" className="btn btn-primary">
                     Войти
                 </button>
             </form>

@@ -1,11 +1,11 @@
 import { useEffect } from "react"
-import useAppStore from "../store/useAppStore"
+// import useAppStore from "../store/useAppStore"
 const Leaderboard = () => {
     const { leaderboard, setLeaderboard } = useAppStore()
 
     const updateLeaderboard = async () => {
         try {
-            const res = await fetch("https://improved-train-g7jjg65vw5rfvwgg-3000.app.github.dev/leaderboard")
+            const res = await fetch(`${import.meta.env.VITE_URL}/leaderboard`)
 
             if (!res.ok) throw new Error(res.error)
 
@@ -18,6 +18,7 @@ const Leaderboard = () => {
             console.error(err)
         }
     }
+    
 
     useEffect(() => {
         updateLeaderboard()
