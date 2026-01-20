@@ -1,4 +1,5 @@
 import { useEffect } from "react"
+import useAppStore from "../store/useAppStore"
 // import useAppStore from "../store/useAppStore"
 const Leaderboard = () => {
     const { leaderboard, setLeaderboard } = useAppStore()

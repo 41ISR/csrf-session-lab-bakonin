@@ -1,8 +1,10 @@
+import { useNavigate } from "react-router-dom"
 import useAppStore from "../store/useAppStore"
 
 const Header = () => {
 
     const { balance } = useAppStore()
+    const navigate = useNavigate()
     return (
         <header className="game-header">
             <div className="user-info">
