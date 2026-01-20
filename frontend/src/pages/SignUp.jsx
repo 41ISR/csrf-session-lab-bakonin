@@ -50,7 +50,7 @@ const SignUp = () => {
 
     return (<div id="auth-screen" className="screen active">
         <div className="auth-container">
-            <h1 className="casino-title">🎲 [ПРИДУМАЙТЕ НАЗВАНИЕ]</h1>
+            <h1 className="casino-title">Регистрация</h1>
             <div className="auth-tabs">
                 <button className="tab-btn" onClick={() => navigate("/signin")}>
                     Авторизация

@@ -204,7 +204,7 @@ const Slot = () => {
                     `🎉 ПОЗДРАВЛЯЕМ! Вы получили ${winAmount} баллов! 🎉`,
                 )
             } else {
-                setWinMessage('[ПРИДУМАЙТЕ ФРАЗУ ПРОИГРЫША]')
+                setWinMessage('ВЫ ПРОИГРАЛИ')
             }
 
             setIsSpinning(false)
@@ -222,7 +222,7 @@ const Slot = () => {
 
             <div className="slot-machine">
                 <div className="slot-machine-header">
-                    <h2>🎲 [ПРИДУМАЙТЕ НАЗВАНИЕ ИГРЫ] 🎲</h2>
+                    <h2>🎲 DROP BOX 🎲</h2>
                 </div>
                 <SlotMachine symbols={reelResults} isSpinning={isSpinning} />
                 <div className="win-message">{message}</div>;
